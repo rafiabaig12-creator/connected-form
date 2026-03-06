@@ -1,0 +1,124 @@
+* {
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient( #ebe1fb 50%, #abb4f9 );
+}
+
+.form-box {
+    width: 350px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2 { margin-bottom: 20px; font-weight: 600; }
+
+.toggle-btn {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn a{
+    text-decoration: none;
+    color: #060606;
+}
+
+.btn.active {
+    background: rgb(170, 153, 231);
+    color: #fff;
+}
+.btn.active:hover {
+    background: rgb(141, 126, 196);
+   
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: rgb(170, 153, 231);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+.submit-btn:hover{
+  background-color:  rgb(141, 126, 196);
+}
+
+#displayArea {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #080808;
+    word-wrap: break-word;
+}
+h4 a{
+    color: #777eba;
+    text-decoration: none;
+    
+}
+
+
+
+/*login form*/
+.form-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center; 
+    margin: 30px;
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background: #d5c8ef;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.login-btn:hover{
+     background: #a193bd;
+}
+h3 { font-size: 16px; margin-bottom: 5px; color: #090909; }
+p { color: #0f0e0e; margin-bottom: 15px; }

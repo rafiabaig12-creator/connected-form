@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="style .css">
+</head>
+<body>
+
+    <div class="form-box">
+        <h2>Login Form</h2>
+        <input type="text" id="emailInput" placeholder="Username">
+        <input type="password" id="passInput" placeholder="Password">
+         <h4>already have account<a href="sing in .html"> Signup</a></h4>
+        <button type="button" class="login-btn" onclick="handleLogin()">Login</button>
+
+    </div>
+
+
+   <div id="displayArea" style="display:none; margin-top:20px; text-align:left;">
+            <h3>Username:</h3>
+            <p id="showEmail"></p>
+             <h3>Password :</h3>
+            <p id="showPass"></p> 
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>
