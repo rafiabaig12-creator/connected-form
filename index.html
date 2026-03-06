@@ -1,29 +1,44 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Login Form</title>
-    <link rel="stylesheet" href="style .css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="form-box">
-        <h2>Login Form</h2>
-        <input type="text" id="emailInput" placeholder="Username">
-        <input type="password" id="passInput" placeholder="Password">
-         <h4>already have account<a href="sing in .html"> Signup</a></h4>
-        <button type="button" class="login-btn" onclick="handleLogin()">Login</button>
+<div class="container">
+    <h2>Student Marksheet</h2>
+    
+    <div class="input-group">
+        <label>Student Name:</label>
+        <input type="text" id="name" placeholder="Enter name">
 
+        <label>Subject 1 Marks:</label>
+        <input type="number" id="sub1" placeholder="Marks out of 100">
+
+        <label>Subject 2 Marks:</label>
+        <input type="number" id="sub2" placeholder="Marks out of 100">
+
+        <label>Subject 3 Marks:</label>
+        <input type="number" id="sub3" placeholder="Marks out of 100">
+
+        <button onclick="calculateResult()">Submit Data</button>
     </div>
 
+    <div id="resultCard" class="result-box">
+        <h3>Final Result</h3>
+        <p><strong>Name:</strong> <span id="displayName"></span></p>
+        <p><strong>math:</strong> <span id="displayS1"></span></p>
+        <p><strong>chemistry:</strong> <span id="displayS2"></span></p>
+        <p><strong>physics:</strong> <span id="displayS3"></span></p>
+        <hr>
+        <p class="total-text"><strong>Total Marks:</strong> <span id="displayTotal"></span> / 300</p>
+        <p><strong>Grade:</strong> <span id="displayGrade"></span></p>
+    </div>
+</div>
 
-   <div id="displayArea" style="display:none; margin-top:20px; text-align:left;">
-            <h3>Username:</h3>
-            <p id="showEmail"></p>
-             <h3>Password :</h3>
-            <p id="showPass"></p> 
-        </div>
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
